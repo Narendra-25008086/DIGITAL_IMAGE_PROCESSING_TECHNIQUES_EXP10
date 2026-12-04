@@ -3,8 +3,8 @@
 # Experiment: Image Morphological Operations – Opening and Closing Using OpenCV
 
 # DEVELOPED BY:
-## Name: Karnam Pareesh Naidu
-## Reg.No:212225230129
+## Name: Narendra Krishnan KS
+## Reg.No:212225240096
 ## Date:04-12-2026
 
 ## Aim
